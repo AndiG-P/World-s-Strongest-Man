@@ -148,12 +148,16 @@ x <- 2006:2026
 plot(x, means_yr,
      xaxt = "n",
      pch = 21,
+     bg = "green",
+     col = "black",
      cex = 2.5,
+     cex.lab = 1.5,
+     mgp = c(2.5, 1, 0),
      xlab = 'Year', ylab = 'Mean BMI')
 axis(1, at = 2006:2026)
 
 
-## Correlation of weight and standing
+## Correlation of BMI and standing
 ## Code from Monty, adapted to use Spearman as x is a discrete ranking
 x <- x_yr[7:21]  ##[1:7] for 2006-2012, [7:21] for 2012-2026
 y <- means_yr[7:21]
@@ -174,9 +178,9 @@ for(i in 1:N) {
   Rs[i] <- cor(Xs, Ys, method = "spearman")
 }
 
-hist(Rs, xlim=c(-1.15, 1.15), main="")
+hist(Rs, xlim=c(-1.15, 1.15), main="", cex.lab = 2, mgp = c(2.5, 1, 0))
 abline(v=c(r, -r), lty=1:2, col=2, lwd=2)
-legend("topright", c("r", "reflect"), col=2, lty=1:2, lwd=2, bty="n")
+legend("topright", c("r", "reflect"), col=2, lty=1:2, lwd=2, bty="n", cex = 1.2)
 
 pval.mc <- 2*min(mean(Rs <= r), mean(Rs >= r))
 pval.mc
