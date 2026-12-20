@@ -90,7 +90,7 @@ for(i in 1:N) {
   Rs[i] <- cor(Xs, Ys, method = "spearman")
 }
 
-hist(Rs, xlim=c(-1.15, 1.15), main="")
+hist(Rs, xlim=c(-1.15, 1.15), main="", cex.lab = 1.5, mgp = c(2.5, 1, 0))
 abline(v=c(r, -r), lty=1:2, col=2, lwd=2)
 legend("topright", c("r", "reflect"), col=2, lty=1:2, lwd=2, bty="n", cex = 1.2)
 
