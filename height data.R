@@ -15,9 +15,12 @@ x <- 1:10 ## setting up x axis
 
 
 # Plotting the results
+# Plotting the results
 plot(x, means,
      xaxt = "n",
      pch = 21,
+     bg = "red",
+     col = "black",
      cex = 2.5,
      xlab = 'Final Standing', ylab = 'Mean Height')
 axis(1, at = 1:10)
