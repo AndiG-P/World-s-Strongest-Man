@@ -14,17 +14,17 @@ means <- c(h1, h2, h3, h4, h5, h6, h7, h8, h9, h10)
 x <- 1:10 ## setting up x axis
 
 
-# # Plotting the results
-# plot(x, means,
-#      xaxt = "n",
-#      pch = 21,
-#      bg = "red",
-#      col = "black",
-#      cex = 2.5,
-#      cex.lab = 1.5,
-#      mgp = c(2.5, 1, 0),
-#      xlab = 'Final Standing', ylab = 'Mean Height')
-# axis(1, at = 1:10)
+# Plotting the results
+plot(x, means,
+     xaxt = "n",
+     pch = 21,
+     bg = "red",
+     col = "black",
+     cex = 2.5,
+     cex.lab = 1.5,
+     mgp = c(2.5, 1, 0),
+     xlab = 'Final Standing', ylab = 'Mean Height')
+axis(1, at = 1:10)
 
 
 # Code from Monty, adapted to use Spearman as x is a discrete ranking
