@@ -10,7 +10,7 @@ plot(x, w,
      pch = 21,
      cex = 2.5,
      ylim = c(-1,8),
-     xlab = 'Year', ylab = 'Mean Weight')
+     xlab = 'Year', ylab = 'Number of Events')
 lines(x, w, type = "l", col = "red", lwd = 2)
 lines(x, s, type = "l", col = "blue", lwd = 2)
 lines(x, e, type = "l", col = "green", lwd = 2)
