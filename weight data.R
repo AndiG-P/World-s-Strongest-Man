@@ -17,12 +17,14 @@ x <- 1:10 ## setting up x axis
 
 
 ## Plotting the results
-plot(x, means_pos,
+plot(x_yr, means_yr,
      xaxt = "n",
      pch = 21,
+     bg = "blue",
+     col = "black",
      cex = 2.5,
-     xlab = 'Final Standing', ylab = 'Mean Weight')
-axis(1, at = 1:10)
+     xlab = 'Year', ylab = 'Mean Weight')
+axis(1, at = 2006:2026)
 
 
 
